@@ -55,3 +55,7 @@ Delete the `source` line from `~/.zshrc` and the `prompt_new_tab_name` line from
 ```sh
 trash ~/.local/state/herdr-tab-titles ~/work/herdr-tab-title
 ```
+
+## License
+
+[MIT](LICENSE)
